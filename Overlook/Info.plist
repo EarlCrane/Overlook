@@ -7,5 +7,12 @@
 		<key>NSAllowsArbitraryLoads</key>
 		<true/>
 	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Overlook uses the local network to discover and connect to KVM devices.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_comet._tcp</string>
+		<string>_kvm._tcp</string>
+	</array>
 </dict>
 </plist>
